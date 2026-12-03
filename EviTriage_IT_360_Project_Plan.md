@@ -1,5 +1,7 @@
 # IT 360 Final Project Plan
 
+> This is the original planning document. See the [README](README.md) for the implemented workflow and the [final report](docs/final_report.pdf) and [in-class slides](docs/presentation_slides.pdf) for the submitted deliverables.
+
 ## EviTriage
 
 **AI-Assisted Security Log Analysis and Forensic Incident Reporting Tool**
